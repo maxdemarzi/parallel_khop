@@ -12,7 +12,7 @@
         <assertj.version>3.12.2</assertj.version>
         <junit-jupiter.version>5.4.2</junit-jupiter.version>
         <maven-surefire-plugin.version>2.22.1</maven-surefire-plugin.version>
-        <neo4j.version>3.5.8</neo4j.version>
+        <neo4j.version>5.26.21</neo4j.version>
         <neo4j.driver.version>1.7.5</neo4j.driver.version>
         <roaring.version>0.7.30</roaring.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
